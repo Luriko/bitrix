@@ -1,0 +1,7 @@
+<?
+if($INCLUDE_FROM_CACHE!='Y')return false;
+$datecreate = '001765969049';
+$dateexpire = '001801969049';
+$ser_content = 'a:2:{s:7:"CONTENT";s:0:"";s:4:"VARS";s:80:"17659687461765968750176596875217659687581765968760176596882517659688351765968841";}';
+return true;
+?>
